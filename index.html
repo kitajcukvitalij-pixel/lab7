@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №7 - AJAX</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="main-container">
+        <h1>Лабораторна робота №7 - AJAX</h1>
+        
+        <!-- Завдання 2: Випадковий жарт -->
+        <div class="container">
+            <h2>🃏 Випадковий жарт</h2>
+            <button onclick="loadRandomJoke()">Отримати випадковий жарт</button>
+            <div id="joke-container">Тут з'явиться жарт...</div>
+        </div>
+
+        <!-- Завдання 3: Форма анкети -->
+        <div class="container">
+            <h2>📝 Форма анкети</h2>
+            <form id="survey-form">
+                <div class="form-group">
+                    <label for="name">Ім'я:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="age">Вік:</label>
+                    <input type="number" id="age" name="age" min="1" max="120" required>
+                </div>
+                <div class="form-group">
+                    <label>Стать:</label>
+                    <div class="radio-group">
+                        <input type="radio" id="male" name="gender" value="male" required>
+                        <label for="male">Чоловік</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Жінка</label>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">Надіслати анкету</button>
+            </form>
+            <div id="form-result"></div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
